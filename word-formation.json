@@ -7415,7 +7415,7 @@
             "word": "accidental",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "tình cờ"
+            "meaningVi": "ngẫu nhiên, không cố ý"
           }
         ],
         "adverb": [
@@ -7473,7 +7473,7 @@
       "id": "actual",
       "baseWord": "ACTUAL",
       "phonetic": "/ˈæktʃəwəl/",
-      "meaningVi": "thực tế",
+      "meaningVi": "thực tế, có thật",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -7484,7 +7484,7 @@
             "word": "actual",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "thực tế"
+            "meaningVi": "thực tế, có thật"
           }
         ],
         "adverb": [
@@ -7492,7 +7492,7 @@
             "word": "actually",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "thực sự"
+            "meaningVi": "thực ra, thật sự"
           }
         ]
       },
@@ -7542,7 +7542,7 @@
       "id": "adopt",
       "baseWord": "ADOPT",
       "phonetic": "/əˈdɑpt/",
-      "meaningVi": "nhận nuôi",
+      "meaningVi": "nhận nuôi; áp dụng",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -7551,7 +7551,7 @@
             "word": "adopt",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "nhận nuôi"
+            "meaningVi": "nhận nuôi; áp dụng"
           }
         ],
         "noun": [
@@ -7692,7 +7692,7 @@
       "id": "afford",
       "baseWord": "AFFORD",
       "phonetic": "/əˈfɔɹd/",
-      "meaningVi": "đủ khả năng",
+      "meaningVi": "đủ khả năng chi trả",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -7701,7 +7701,7 @@
             "word": "afford",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "đủ khả năng"
+            "meaningVi": "đủ khả năng chi trả"
           }
         ],
         "noun": [],
@@ -7716,7 +7716,7 @@
             "word": "unaffordable",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "không đủ khả năng chi trả"
+            "meaningVi": "quá đắt, vượt khả năng chi trả"
           }
         ],
         "adverb": []
@@ -7746,7 +7746,7 @@
             "word": "allowance",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "trợ cấp"
+            "meaningVi": "tiền trợ cấp, tiền tiêu vặt"
           }
         ],
         "adjective": [],
@@ -7760,7 +7760,7 @@
       "id": "amaze",
       "baseWord": "AMAZE",
       "phonetic": "/əˈmeɪz/",
-      "meaningVi": "ngạc nhiên",
+      "meaningVi": "làm kinh ngạc",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -7769,7 +7769,7 @@
             "word": "amaze",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "ngạc nhiên"
+            "meaningVi": "làm kinh ngạc"
           }
         ],
         "noun": [
@@ -7785,13 +7785,13 @@
             "word": "amazing",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "tuyệt vời"
+            "meaningVi": "đáng kinh ngạc, tuyệt vời"
           },
           {
             "word": "amazed",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "kinh ngạc"
+            "meaningVi": "cảm thấy kinh ngạc"
           }
         ],
         "adverb": [
@@ -7799,7 +7799,7 @@
             "word": "amazingly",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "đáng kinh ngạc"
+            "meaningVi": "một cách đáng kinh ngạc"
           }
         ]
       },
@@ -7855,7 +7855,7 @@
       "id": "angry",
       "baseWord": "ANGRY",
       "phonetic": "/ˈæŋɡɹi/",
-      "meaningVi": "tức giận",
+      "meaningVi": "tức giận, giận",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -7873,7 +7873,7 @@
             "word": "angry",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "tức giận"
+            "meaningVi": "tức giận, giận"
           }
         ],
         "adverb": [
@@ -7881,7 +7881,7 @@
             "word": "angrily",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "giận dữ"
+            "meaningVi": "một cách giận dữ"
           }
         ]
       },
@@ -7924,7 +7924,7 @@
       "id": "annual",
       "baseWord": "ANNUAL",
       "phonetic": "/ˈænjuəl/",
-      "meaningVi": "hàng năm, năm một, từng năm",
+      "meaningVi": "thường niên, hằng năm",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -7935,7 +7935,7 @@
             "word": "annual",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "hàng năm, năm một, từng năm"
+            "meaningVi": "thường niên, hằng năm"
           }
         ],
         "adverb": [
@@ -7943,7 +7943,7 @@
             "word": "annually",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "hằng năm"
+            "meaningVi": "hằng năm, mỗi năm"
           }
         ]
       },
@@ -7988,37 +7988,6 @@
       "example": "there was such anxiety among doctors",
       "examAsked": null,
       "note": "biến đổi bất quy tắc"
-    },
-    {
-      "id": "apparent",
-      "baseWord": "APPARENT",
-      "phonetic": "/əˈpɛɹənt/",
-      "meaningVi": "rõ ràng, có vẻ như",
-      "tier": 4,
-      "examCount": 1,
-      "forms": {
-        "verb": [],
-        "noun": [],
-        "adjective": [
-          {
-            "word": "apparent",
-            "tag": "plain",
-            "starCount": null,
-            "meaningVi": "rõ ràng, có vẻ như"
-          }
-        ],
-        "adverb": [
-          {
-            "word": "apparently",
-            "tag": "star",
-            "starCount": 1,
-            "meaningVi": "có vẻ như, nghe nói là"
-          }
-        ]
-      },
-      "example": "bears and wolves have apparently discovered rubbish bins",
-      "examAsked": null,
-      "note": null
     },
     {
       "id": "appeal",
@@ -8333,7 +8302,7 @@
             "word": "atmospheric",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "khí quyển"
+            "meaningVi": "thuộc khí quyển"
           }
         ],
         "adverb": []
@@ -8346,7 +8315,7 @@
       "id": "attend",
       "baseWord": "ATTEND",
       "phonetic": "/əˈtɛnd/",
-      "meaningVi": "tham dự, có mặt",
+      "meaningVi": "tham dự",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -8355,7 +8324,7 @@
             "word": "attend",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "tham dự, có mặt"
+            "meaningVi": "tham dự"
           }
         ],
         "noun": [
@@ -8369,7 +8338,7 @@
             "word": "attendance",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "sự có mặt, số người dự"
+            "meaningVi": "sự có mặt; số người tham dự"
           },
           {
             "word": "attendant",
@@ -8427,7 +8396,7 @@
       "id": "available",
       "baseWord": "AVAILABLE",
       "phonetic": "/əˈveɪləbəl/",
-      "meaningVi": "có sẵn; có thể sử dụn",
+      "meaningVi": "có sẵn, dùng được",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -8437,7 +8406,7 @@
             "word": "availability",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "tình trạng sẵn có"
+            "meaningVi": "sự sẵn có (còn hàng, còn chỗ)"
           }
         ],
         "adjective": [
@@ -8445,7 +8414,7 @@
             "word": "available",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "có sẵn; có thể sử dụng"
+            "meaningVi": "có sẵn, dùng được"
           },
           {
             "word": "unavailable",
@@ -8538,7 +8507,7 @@
       "id": "blind",
       "baseWord": "BLIND",
       "phonetic": "/ˈblaɪnd/",
-      "meaningVi": "đui mù",
+      "meaningVi": "bị mù, khiếm thị",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -8548,7 +8517,7 @@
             "word": "blindness",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "mù lòa"
+            "meaningVi": "tình trạng mù lòa"
           }
         ],
         "adjective": [
@@ -8556,7 +8525,7 @@
             "word": "blind",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "đui mù"
+            "meaningVi": "bị mù, khiếm thị"
           }
         ],
         "adverb": [
@@ -8576,7 +8545,7 @@
       "id": "bore",
       "baseWord": "BORE",
       "phonetic": "/ˈbɔɹ/",
-      "meaningVi": "người hoặc việc tẻ nhạt",
+      "meaningVi": "người hoặc việc chán ngắt",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -8592,7 +8561,7 @@
             "word": "bore",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "người hoặc việc tẻ nhạt"
+            "meaningVi": "người hoặc việc chán ngắt"
           }
         ],
         "adjective": [
@@ -8606,7 +8575,7 @@
             "word": "boring",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "tẻ nhạt, chán (nói về sự vật)"
+            "meaningVi": "chán, tẻ nhạt (nói về sự vật)"
           }
         ],
         "adverb": []
@@ -8660,7 +8629,7 @@
             "word": "boyhood",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "tuổi thơ"
+            "meaningVi": "thời thơ ấu (của con trai)"
           },
           {
             "word": "boy",
@@ -8674,7 +8643,7 @@
             "word": "boyish",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "trẻ con"
+            "meaningVi": "trẻ trung như một cậu bé"
           }
         ],
         "adverb": []
@@ -8704,7 +8673,7 @@
             "word": "upbringing",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "giáo dục"
+            "meaningVi": "sự nuôi dạy"
           }
         ],
         "adjective": [],
@@ -8718,7 +8687,7 @@
       "id": "build",
       "baseWord": "BUILD",
       "phonetic": "/ˈbɪld/",
-      "meaningVi": "sự xây dựng",
+      "meaningVi": "vóc dáng",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -8735,7 +8704,7 @@
             "word": "build",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "sự xây dựng"
+            "meaningVi": "vóc dáng"
           },
           {
             "word": "builder",
@@ -8836,7 +8805,7 @@
             "word": "carelessly",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "bất cẩn"
+            "meaningVi": "một cách bất cẩn, cẩu thả"
           }
         ]
       },
@@ -8879,7 +8848,7 @@
       "id": "certain",
       "baseWord": "CERTAIN",
       "phonetic": "/ˈsɝtən/",
-      "meaningVi": "nhất định",
+      "meaningVi": "chắc chắn; nào đó, nhất định",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -8909,7 +8878,7 @@
             "word": "certain",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "nhất định"
+            "meaningVi": "chắc chắn; nào đó, nhất định"
           }
         ],
         "adverb": [
@@ -8929,7 +8898,7 @@
       "id": "challenge",
       "baseWord": "CHALLENGE",
       "phonetic": "/ˈtʃæləndʒ/",
-      "meaningVi": "thách thức",
+      "meaningVi": "thử thách; thách thức",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -8939,7 +8908,7 @@
             "word": "challenge",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "thách thức"
+            "meaningVi": "thử thách; thách thức"
           }
         ],
         "adjective": [
@@ -9014,7 +8983,7 @@
             "word": "childish",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "trẻ con"
+            "meaningVi": "như trẻ con, ấu trĩ"
           }
         ],
         "adverb": []
@@ -9045,7 +9014,7 @@
             "word": "circular",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "tròn, vòng, vòng quanh"
+            "meaningVi": "có dạng hình tròn; vòng quanh"
           }
         ],
         "adverb": []
@@ -9058,7 +9027,7 @@
       "id": "circulate",
       "baseWord": "CIRCULATE",
       "phonetic": "/ˈsɝkjəˌleɪt/",
-      "meaningVi": "lưu hành",
+      "meaningVi": "lưu hành, truyền đi; lưu thông",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -9067,7 +9036,7 @@
             "word": "circulate",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "lưu hành"
+            "meaningVi": "lưu hành, truyền đi; lưu thông"
           }
         ],
         "noun": [
@@ -9075,7 +9044,7 @@
             "word": "circulation",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "sự lưu thông"
+            "meaningVi": "sự lưu thông (máu, không khí, nước)"
           }
         ],
         "adjective": [],
@@ -9119,7 +9088,7 @@
       "id": "civilise",
       "baseWord": "CIVILISE",
       "phonetic": "/ˈsɪvəˌlaɪz/",
-      "meaningVi": "văn minh",
+      "meaningVi": "làm cho văn minh hơn",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -9128,7 +9097,7 @@
             "word": "civilise",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "văn minh"
+            "meaningVi": "làm cho văn minh hơn"
           }
         ],
         "noun": [
@@ -9144,7 +9113,7 @@
             "word": "civilised",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "văn minh; lịch sự"
+            "meaningVi": "văn minh, lịch sự"
           }
         ],
         "adverb": []
@@ -9239,7 +9208,7 @@
       "id": "coincide",
       "baseWord": "COINCIDE",
       "phonetic": "/ˌkoʊɪnˈsaɪd/",
-      "meaningVi": "trùng hợp",
+      "meaningVi": "trùng với, xảy ra cùng lúc",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -9248,7 +9217,7 @@
             "word": "coincide",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "trùng hợp"
+            "meaningVi": "trùng với, xảy ra cùng lúc"
           }
         ],
         "noun": [
@@ -9264,7 +9233,7 @@
             "word": "coincidental",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "trùng hợp ngẫu nhiên"
+            "meaningVi": "trùng hợp tình cờ"
           }
         ],
         "adverb": []
@@ -9314,7 +9283,7 @@
       "id": "colour",
       "baseWord": "COLOUR",
       "phonetic": "/ˈkʌlɚ/",
-      "meaningVi": "màu, sắc, màu sắc",
+      "meaningVi": "màu, màu sắc",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -9324,7 +9293,7 @@
             "word": "colour",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "màu, sắc, màu sắc"
+            "meaningVi": "màu, màu sắc"
           }
         ],
         "adjective": [
@@ -9332,7 +9301,7 @@
             "word": "colourful",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "đầy màu sắc"
+            "meaningVi": "sặc sỡ, nhiều màu"
           },
           {
             "word": "colourless",
@@ -9399,7 +9368,7 @@
             "word": "uncomfortable",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "khó chịu"
+            "meaningVi": "không thoải mái"
           },
           {
             "word": "comfortable",
@@ -9419,7 +9388,7 @@
             "word": "uncomfortably",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "một cách khó chịu"
+            "meaningVi": "một cách không thoải mái"
           }
         ]
       },
@@ -9479,7 +9448,7 @@
             "word": "commercial",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "buôn bán"
+            "meaningVi": "thuộc thương mại"
           }
         ],
         "adverb": [
@@ -9605,7 +9574,7 @@
       "id": "complete",
       "baseWord": "COMPLETE",
       "phonetic": "/kəmˈplit/",
-      "meaningVi": "đầy đủ, trọn vẹn, hoàn toàn",
+      "meaningVi": "đầy đủ, trọn vẹn",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -9615,7 +9584,7 @@
             "word": "completion",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "hoàn thành"
+            "meaningVi": "sự hoàn thành"
           }
         ],
         "adjective": [
@@ -9629,7 +9598,7 @@
             "word": "complete",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "đầy đủ, trọn vẹn, hoàn toàn"
+            "meaningVi": "đầy đủ, trọn vẹn"
           }
         ],
         "adverb": [
@@ -9649,7 +9618,7 @@
       "id": "compose",
       "baseWord": "COMPOSE",
       "phonetic": "/kəmˈpoʊz/",
-      "meaningVi": "soạn",
+      "meaningVi": "sáng tác, soạn (nhạc)",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -9658,7 +9627,7 @@
             "word": "compose",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "soạn"
+            "meaningVi": "sáng tác, soạn (nhạc)"
           }
         ],
         "noun": [
@@ -9711,7 +9680,7 @@
             "word": "concentrated",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "đậm đặc; tập trung cao độ"
+            "meaningVi": "đậm đặc, cô đặc; (nỗ lực) tập trung cao độ"
           }
         ],
         "adverb": []
@@ -9778,7 +9747,7 @@
             "word": "consciousness",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "ý thức"
+            "meaningVi": "ý thức, nhận thức"
           }
         ],
         "adjective": [
@@ -9841,7 +9810,7 @@
             "word": "container",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "thùng chứa"
+            "meaningVi": "hộp, thùng đựng"
           }
         ],
         "adjective": [],
@@ -9904,7 +9873,7 @@
             "word": "continuous",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "liên tục, không ngắt quãng"
+            "meaningVi": "liên tục, không ngừng"
           }
         ],
         "adverb": [
@@ -9912,13 +9881,13 @@
             "word": "continually",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "liên tục, lặp đi lặp lại"
+            "meaningVi": "lặp đi lặp lại, hết lần này đến lần khác"
           },
           {
             "word": "continuously",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "một cách liên tục không ngắt quãng"
+            "meaningVi": "một cách không ngắt quãng"
           }
         ]
       },
@@ -10082,13 +10051,13 @@
             "word": "discover",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "khám phá ra"
+            "meaningVi": "khám phá ra, phát hiện ra lần đầu"
           },
           {
             "word": "uncover",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "phát hiện ra, vén màn"
+            "meaningVi": "mở lớp che ra; làm lộ ra điều bị che giấu"
           }
         ],
         "noun": [
@@ -10147,7 +10116,7 @@
       "id": "crime",
       "baseWord": "CRIME",
       "phonetic": "/ˈkɹaɪm/",
-      "meaningVi": "tội ác",
+      "meaningVi": "tội, hành vi phạm tội",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -10157,13 +10126,13 @@
             "word": "criminal",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "kẻ phạm tội, tội phạm"
+            "meaningVi": "kẻ phạm tội"
           },
           {
             "word": "crime",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "tội ác"
+            "meaningVi": "tội, hành vi phạm tội"
           }
         ],
         "adjective": [],
@@ -10301,7 +10270,7 @@
             "word": "defence",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "sự phòng thủ, hàng rào bảo vệ"
+            "meaningVi": "sự phòng thủ; vật hoặc cách phòng vệ"
           },
           {
             "word": "defender",
@@ -10328,7 +10297,7 @@
       "id": "define",
       "baseWord": "DEFINE",
       "phonetic": "/dɪˈfaɪn/",
-      "meaningVi": "định nghĩa, xác định r",
+      "meaningVi": "định nghĩa, xác định rõ",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -10345,7 +10314,7 @@
             "word": "definition",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "định nghĩa"
+            "meaningVi": "lời định nghĩa"
           }
         ],
         "adjective": [
@@ -10361,7 +10330,7 @@
             "word": "definitely",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "chắc chắn"
+            "meaningVi": "chắc chắn, nhất định"
           }
         ]
       },
@@ -10392,7 +10361,7 @@
             "word": "deliberately",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "một cách cố ý; có chủ tâm"
+            "meaningVi": "một cách cố ý"
           }
         ]
       },
@@ -10404,7 +10373,7 @@
       "id": "demand",
       "baseWord": "DEMAND",
       "phonetic": "/dɪˈmænd/",
-      "meaningVi": "sự đòi hỏi, sự yêu cầu",
+      "meaningVi": "nhu cầu; sự đòi hỏi",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -10414,7 +10383,7 @@
             "word": "demand",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "sự đòi hỏi, sự yêu cầu"
+            "meaningVi": "nhu cầu; sự đòi hỏi"
           }
         ],
         "adjective": [
@@ -10452,7 +10421,7 @@
             "word": "departure",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "sự khởi hành, chuyến đi"
+            "meaningVi": "sự khởi hành, sự rời đi"
           }
         ],
         "adjective": [],
@@ -10466,7 +10435,7 @@
       "id": "depend",
       "baseWord": "DEPEND",
       "phonetic": "/dɪˈpɛnd/",
-      "meaningVi": "phụ thuộc",
+      "meaningVi": "phụ thuộc vào, tùy vào",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -10475,7 +10444,7 @@
             "word": "depend",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "phụ thuộc"
+            "meaningVi": "phụ thuộc vào, tùy vào"
           }
         ],
         "noun": [
@@ -10491,7 +10460,7 @@
             "word": "dependent",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "phụ thuộc vào"
+            "meaningVi": "phụ thuộc vào, cần dựa vào"
           }
         ],
         "adverb": []
@@ -10504,7 +10473,7 @@
       "id": "despair",
       "baseWord": "DESPAIR",
       "phonetic": "/dɪˈspɛɹ/",
-      "meaningVi": "sự thất vọng",
+      "meaningVi": "nỗi tuyệt vọng, mất hết hy vọng",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -10514,13 +10483,13 @@
             "word": "despair",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "sự thất vọng"
+            "meaningVi": "nỗi tuyệt vọng, mất hết hy vọng"
           },
           {
             "word": "desperation",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "sự tuyệt vọng"
+            "meaningVi": "sự tuyệt vọng đến mức làm liều"
           }
         ],
         "adjective": [
@@ -10536,7 +10505,7 @@
             "word": "desperately",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "tuyệt vọng"
+            "meaningVi": "một cách tuyệt vọng, cuống cuồng"
           }
         ]
       },
@@ -10634,7 +10603,7 @@
             "word": "digestion",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "tiêu hóa"
+            "meaningVi": "sự tiêu hóa"
           },
           {
             "word": "digest",
@@ -10654,7 +10623,7 @@
             "word": "digestive",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "tiêu hoá"
+            "meaningVi": "thuộc về tiêu hóa"
           }
         ],
         "adverb": []
@@ -10667,7 +10636,7 @@
       "id": "direct",
       "baseWord": "DIRECT",
       "phonetic": "/dɚˈɛkt/",
-      "meaningVi": "trực tiếp; chỉ đạo",
+      "meaningVi": "trực tiếp, thẳng",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -10691,7 +10660,7 @@
             "word": "direct",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "trực tiếp; chỉ đạo"
+            "meaningVi": "trực tiếp, thẳng"
           },
           {
             "word": "indirect",
@@ -10872,7 +10841,7 @@
             "word": "distinctive",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "đặc biệt"
+            "meaningVi": "đặc trưng, dễ nhận ra"
           },
           {
             "word": "distinct",
@@ -10923,7 +10892,7 @@
             "word": "distracting",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "gây mất tập trung"
+            "meaningVi": "gây xao nhãng, làm mất tập trung"
           }
         ],
         "adverb": []
@@ -10954,7 +10923,7 @@
             "word": "doubtful",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "nghi ngờ"
+            "meaningVi": "cảm thấy không chắc, hoài nghi"
           }
         ],
         "adverb": [
@@ -10962,7 +10931,7 @@
             "word": "undoubtedly",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "chắc chắn"
+            "meaningVi": "không còn nghi ngờ gì nữa"
           }
         ]
       },
@@ -11000,7 +10969,7 @@
             "word": "dramatically",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "một cách đột ngột"
+            "meaningVi": "một cách đáng kể, đột ngột"
           }
         ]
       },
@@ -11012,7 +10981,7 @@
       "id": "draw",
       "baseWord": "DRAW",
       "phonetic": "/ˈdɹɔ/",
-      "meaningVi": "sự kéo",
+      "meaningVi": "điểm thu hút, sức hút",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -11022,13 +10991,13 @@
             "word": "drawing",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "bản vẽ"
+            "meaningVi": "bức vẽ, bản vẽ"
           },
           {
             "word": "draw",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "sự kéo"
+            "meaningVi": "điểm thu hút, sức hút"
           }
         ],
         "adjective": [],
@@ -11042,7 +11011,7 @@
       "id": "embarrass",
       "baseWord": "EMBARRASS",
       "phonetic": "/ɪmˈbɛɹəs/",
-      "meaningVi": "làm xấu hổ",
+      "meaningVi": "làm (ai) xấu hổ",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -11051,7 +11020,7 @@
             "word": "embarrass",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "làm xấu hổ"
+            "meaningVi": "làm (ai) xấu hổ"
           }
         ],
         "noun": [
@@ -11059,7 +11028,7 @@
             "word": "embarrassment",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "bối rối"
+            "meaningVi": "sự xấu hổ, sự ngượng ngùng"
           }
         ],
         "adjective": [
@@ -11067,13 +11036,13 @@
             "word": "embarrassed",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "xấu hổ"
+            "meaningVi": "cảm thấy xấu hổ (nói về người)"
           },
           {
             "word": "embarrassing",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "gây xấu hổ"
+            "meaningVi": "đáng ngượng (nói về sự việc)"
           }
         ],
         "adverb": []
@@ -11086,7 +11055,7 @@
       "id": "engage",
       "baseWord": "ENGAGE",
       "phonetic": "/ɛnˈɡeɪdʒ/",
-      "meaningVi": "tham gia",
+      "meaningVi": "thu hút (ai) chú ý hoặc tham gia",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -11095,7 +11064,7 @@
             "word": "engage",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "tham gia"
+            "meaningVi": "thu hút (ai) chú ý hoặc tham gia"
           }
         ],
         "noun": [
@@ -11199,7 +11168,7 @@
       "id": "equal",
       "baseWord": "EQUAL",
       "phonetic": "/ˈikwəl/",
-      "meaningVi": "ngang, bằng",
+      "meaningVi": "bằng nhau, ngang nhau",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -11217,7 +11186,7 @@
             "word": "equal",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "ngang, bằng"
+            "meaningVi": "bằng nhau, ngang nhau"
           },
           {
             "word": "unequal",
@@ -11231,7 +11200,7 @@
             "word": "equally",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "bằng nhau"
+            "meaningVi": "một cách đồng đều, như nhau"
           }
         ]
       },
@@ -11318,7 +11287,7 @@
       "id": "evolve",
       "baseWord": "EVOLVE",
       "phonetic": "/ɪˈvɑlv/",
-      "meaningVi": "phát triển; tiến hóa",
+      "meaningVi": "tiến hóa; phát triển dần",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -11327,7 +11296,7 @@
             "word": "evolve",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "phát triển; tiến hóa"
+            "meaningVi": "tiến hóa; phát triển dần"
           }
         ],
         "noun": [
@@ -11343,7 +11312,7 @@
             "word": "evolutionary",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "tiến hóa"
+            "meaningVi": "thuộc về tiến hóa"
           }
         ],
         "adverb": []
@@ -11394,18 +11363,19 @@
       "id": "exhaust",
       "baseWord": "EXHAUST",
       "phonetic": "/ɪɡˈzɔst/",
-      "meaningVi": "làm kiệt sức",
+      "meaningVi": "làm (ai) kiệt sức",
       "tier": 4,
       "examCount": 1,
       "forms": {
-        "verb": [],
-        "noun": [
+        "verb": [
           {
             "word": "exhaust",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "làm kiệt sức"
-          },
+            "meaningVi": "làm (ai) kiệt sức"
+          }
+        ],
+        "noun": [
           {
             "word": "exhaustion",
             "tag": "diamond",
@@ -11418,7 +11388,7 @@
             "word": "exhausting",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "làm mệt lử (nói về sự vật)"
+            "meaningVi": "gây mệt lử (nói về sự việc)"
           },
           {
             "word": "exhausted",
@@ -11455,7 +11425,7 @@
             "word": "experimental",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "thực nghiệm"
+            "meaningVi": "thực nghiệm, mang tính thử nghiệm"
           }
         ],
         "adverb": []
@@ -11485,7 +11455,7 @@
             "word": "exploration",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "thăm dò"
+            "meaningVi": "sự thăm dò, sự khám phá"
           },
           {
             "word": "explorer",
@@ -11530,7 +11500,7 @@
             "word": "extended",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "kéo dài hơn, mở rộng ra"
+            "meaningVi": "được kéo dài, được gia hạn"
           },
           {
             "word": "extensive",
@@ -11549,7 +11519,7 @@
       "id": "extraordinary",
       "baseWord": "EXTRAORDINARY",
       "phonetic": "/ˌɛkstɹəˈɔɹdəˌnɛɹi/",
-      "meaningVi": "EXTRAORDINAR phi thường",
+      "meaningVi": "phi thường",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -11648,7 +11618,7 @@
       "id": "fantasy",
       "baseWord": "FANTASY",
       "phonetic": "/ˈfæntəsi/",
-      "meaningVi": "tưởng tượng",
+      "meaningVi": "điều tưởng tượng; truyện giả tưởng",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -11658,7 +11628,7 @@
             "word": "fantasy",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "tưởng tượng"
+            "meaningVi": "điều tưởng tượng; truyện giả tưởng"
           }
         ],
         "adjective": [
@@ -11698,7 +11668,7 @@
             "word": "further",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "thêm nữa"
+            "meaningVi": "xa hơn; thêm nữa"
           }
         ]
       },
@@ -11727,7 +11697,7 @@
             "word": "fascination",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "sức hấp dẫn"
+            "meaningVi": "sự say mê, sức cuốn hút"
           }
         ],
         "adjective": [
@@ -11754,7 +11724,7 @@
       "id": "feed",
       "baseWord": "FEED",
       "phonetic": "/ˈfid/",
-      "meaningVi": "sự ăn, sự cho ăn",
+      "meaningVi": "thức ăn cho vật nuôi; một bữa cho ăn",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -11770,7 +11740,7 @@
             "word": "feed",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "sự ăn, sự cho ăn"
+            "meaningVi": "thức ăn cho vật nuôi; một bữa cho ăn"
           }
         ],
         "adjective": [],
@@ -11890,7 +11860,7 @@
       "id": "found",
       "baseWord": "FOUND",
       "phonetic": "/ˈfaʊnd/",
-      "meaningVi": "tìm thấy",
+      "meaningVi": "thành lập",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -11899,7 +11869,7 @@
             "word": "found",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "tìm thấy"
+            "meaningVi": "thành lập"
           }
         ],
         "noun": [
@@ -11932,7 +11902,14 @@
       "examCount": 1,
       "forms": {
         "verb": [],
-        "noun": [],
+        "noun": [
+          {
+            "word": "four",
+            "tag": "plain",
+            "starCount": null,
+            "meaningVi": "bốn"
+          }
+        ],
         "adjective": [
           {
             "word": "fourth",
@@ -11941,14 +11918,7 @@
             "meaningVi": "thứ tư"
           }
         ],
-        "adverb": [
-          {
-            "word": "four",
-            "tag": "plain",
-            "starCount": null,
-            "meaningVi": "bốn"
-          }
-        ]
+        "adverb": []
       },
       "example": "the fourth largest city in Ireland",
       "examAsked": null,
@@ -12112,22 +12082,23 @@
       "examCount": 1,
       "forms": {
         "verb": [],
-        "noun": [],
-        "adjective": [
-          {
-            "word": "fundamental",
-            "tag": "star",
-            "starCount": 1,
-            "meaningVi": "cơ bản, cơ sở, chủ yếu"
-          }
-        ],
-        "adverb": [
+        "noun": [
           {
             "word": "fundament",
             "tag": "plain",
             "starCount": null,
             "meaningVi": "nền tảng"
-          },
+          }
+        ],
+        "adjective": [
+          {
+            "word": "fundamental",
+            "tag": "star",
+            "starCount": 1,
+            "meaningVi": "cơ bản, chủ yếu"
+          }
+        ],
+        "adverb": [
           {
             "word": "fundamentally",
             "tag": "diamond",
@@ -12193,7 +12164,7 @@
             "word": "glamorous",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "quyến rũ"
+            "meaningVi": "lộng lẫy, đầy sức hút"
           }
         ],
         "adverb": []
@@ -12224,7 +12195,7 @@
             "word": "global",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "toàn cầu"
+            "meaningVi": "mang tính toàn cầu"
           }
         ],
         "adverb": [
@@ -12232,7 +12203,7 @@
             "word": "globally",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "trên toàn cầu"
+            "meaningVi": "trên khắp thế giới"
           }
         ]
       },
@@ -12241,40 +12212,10 @@
       "note": "đổi chính tả khi thêm hậu tố"
     },
     {
-      "id": "god",
-      "baseWord": "GOD",
-      "phonetic": "/ˈɡɑd/",
-      "meaningVi": "chúa ơi",
-      "tier": 4,
-      "examCount": 1,
-      "forms": {
-        "verb": [],
-        "noun": [
-          {
-            "word": "goddess",
-            "tag": "star",
-            "starCount": 1,
-            "meaningVi": "nữ thần"
-          },
-          {
-            "word": "god",
-            "tag": "plain",
-            "starCount": null,
-            "meaningVi": "chúa ơi"
-          }
-        ],
-        "adjective": [],
-        "adverb": []
-      },
-      "example": "the lunar phases were associated with the goddess Selene",
-      "examAsked": null,
-      "note": null
-    },
-    {
       "id": "great",
       "baseWord": "GREAT",
       "phonetic": "/ˈɡɹeɪt/",
-      "meaningVi": "tuyệt vời",
+      "meaningVi": "tuyệt, rất hay; to lớn",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -12292,7 +12233,7 @@
             "word": "great",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "tuyệt vời"
+            "meaningVi": "tuyệt, rất hay; to lớn"
           }
         ],
         "adverb": [
@@ -12353,7 +12294,7 @@
             "word": "guidance",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "hướng dẫn"
+            "meaningVi": "sự hướng dẫn, lời chỉ bảo"
           },
           {
             "word": "guide",
@@ -12565,7 +12506,7 @@
             "word": "unhelpful",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "vô ích"
+            "meaningVi": "không giúp ích"
           }
         ],
         "adverb": [
@@ -12654,7 +12595,7 @@
             "word": "hopelessly",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "vô vọng"
+            "meaningVi": "một cách vô vọng, tệ đến mức hết cách"
           }
         ]
       },
@@ -12722,7 +12663,7 @@
             "word": "hungrily",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "thèm ăn"
+            "meaningVi": "một cách thèm thuồng"
           }
         ]
       },
@@ -12909,7 +12850,7 @@
             "word": "imaginary",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "tưởng tượng, không có thật"
+            "meaningVi": "không có thật, do tưởng tượng"
           },
           {
             "word": "unimaginable",
@@ -12976,7 +12917,7 @@
             "word": "improvement",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "cải tiến"
+            "meaningVi": "sự cải thiện, sự cải tiến"
           }
         ],
         "adjective": [],
@@ -12985,37 +12926,6 @@
       "example": "there has been an improvement in the power of their brains",
       "examAsked": null,
       "note": null
-    },
-    {
-      "id": "incredible",
-      "baseWord": "INCREDIBLE",
-      "phonetic": "/ˌɪnˈkɹɛdəbəl/",
-      "meaningVi": "không thể tin được",
-      "tier": 4,
-      "examCount": 1,
-      "forms": {
-        "verb": [],
-        "noun": [],
-        "adjective": [
-          {
-            "word": "incredible",
-            "tag": "plain",
-            "starCount": null,
-            "meaningVi": "không thể tin được"
-          }
-        ],
-        "adverb": [
-          {
-            "word": "incredibly",
-            "tag": "star",
-            "starCount": 1,
-            "meaningVi": "vô cùng"
-          }
-        ]
-      },
-      "example": "genetics has proven to be incredibly useful",
-      "examAsked": null,
-      "note": "đổi chính tả khi thêm hậu tố"
     },
     {
       "id": "independent",
@@ -13234,7 +13144,7 @@
             "word": "inspirational",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "đầy cảm hứng, truyền động lực"
+            "meaningVi": "truyền cảm hứng, truyền động lực"
           },
           {
             "word": "inspiring",
@@ -13302,7 +13212,7 @@
             "word": "intellectual",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "trí óc"
+            "meaningVi": "thuộc trí tuệ"
           }
         ],
         "adverb": []
@@ -13395,23 +13305,24 @@
       "id": "invite",
       "baseWord": "INVITE",
       "phonetic": "/ˌɪnˈvaɪt/",
-      "meaningVi": "sự mời",
+      "meaningVi": "mời",
       "tier": 4,
       "examCount": 1,
       "forms": {
-        "verb": [],
+        "verb": [
+          {
+            "word": "invite",
+            "tag": "plain",
+            "starCount": null,
+            "meaningVi": "mời"
+          }
+        ],
         "noun": [
           {
             "word": "invitation",
             "tag": "star",
             "starCount": 1,
             "meaningVi": "lời mời"
-          },
-          {
-            "word": "invite",
-            "tag": "plain",
-            "starCount": null,
-            "meaningVi": "sự mời"
           }
         ],
         "adjective": [],
@@ -13463,7 +13374,7 @@
       "id": "irritate",
       "baseWord": "IRRITATE",
       "phonetic": "/ˈɪɹɪˌteɪt/",
-      "meaningVi": "chọc tức",
+      "meaningVi": "làm (ai) bực mình, khó chịu",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -13472,7 +13383,7 @@
             "word": "irritate",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "chọc tức"
+            "meaningVi": "làm (ai) bực mình, khó chịu"
           }
         ],
         "noun": [
@@ -13494,7 +13405,7 @@
             "word": "irritating",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "khó chịu"
+            "meaningVi": "gây bực mình"
           }
         ],
         "adverb": []
@@ -13507,7 +13418,7 @@
       "id": "isolate",
       "baseWord": "ISOLATE",
       "phonetic": "/ˈaɪsəˌleɪt/",
-      "meaningVi": "cô lập",
+      "meaningVi": "cô lập, tách riêng",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -13516,7 +13427,7 @@
             "word": "isolate",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "cô lập"
+            "meaningVi": "cô lập, tách riêng"
           }
         ],
         "noun": [
@@ -13623,7 +13534,7 @@
             "word": "labourer",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "người lao động"
+            "meaningVi": "người lao động chân tay"
           },
           {
             "word": "labour",
@@ -13653,7 +13564,7 @@
             "word": "landing",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "hạ cánh"
+            "meaningVi": "sự hạ cánh"
           },
           {
             "word": "land",
@@ -13810,7 +13721,7 @@
       "id": "mad",
       "baseWord": "MAD",
       "phonetic": "/ˈmæd/",
-      "meaningVi": "điên",
+      "meaningVi": "điên, điên rồ",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -13828,7 +13739,7 @@
             "word": "mad",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "điên"
+            "meaningVi": "điên, điên rồ"
           }
         ],
         "adverb": []
@@ -13872,7 +13783,7 @@
       "id": "major",
       "baseWord": "MAJOR",
       "phonetic": "/ˈmeɪdʒɚ/",
-      "meaningVi": "chính",
+      "meaningVi": "chính, lớn, quan trọng",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -13890,7 +13801,7 @@
             "word": "major",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "chính"
+            "meaningVi": "chính, lớn, quan trọng"
           }
         ],
         "adverb": []
@@ -13995,7 +13906,7 @@
             "word": "marvellous",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "tuyệt vời"
+            "meaningVi": "tuyệt diệu"
           }
         ],
         "adverb": []
@@ -14076,7 +13987,7 @@
       "id": "measure",
       "baseWord": "MEASURE",
       "phonetic": "/ˈmɛʒɚ/",
-      "meaningVi": "sự đo, sự đo lường",
+      "meaningVi": "biện pháp; thước đo",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -14086,13 +13997,13 @@
             "word": "measurement",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "đo lường"
+            "meaningVi": "sự đo lường; số đo"
           },
           {
             "word": "measure",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "sự đo, sự đo lường"
+            "meaningVi": "biện pháp; thước đo"
           }
         ],
         "adjective": [],
@@ -14143,7 +14054,7 @@
       "id": "minimum",
       "baseWord": "MINIMUM",
       "phonetic": "/ˈmɪnəməm/",
-      "meaningVi": "số lượng tối thiểu, mức tối thiểu, tối thiể",
+      "meaningVi": "số lượng tối thiểu, mức tối thiểu, tối thiểu",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -14168,7 +14079,7 @@
             "word": "minimal",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "tối thiểu"
+            "meaningVi": "rất ít, không đáng kể"
           }
         ],
         "adverb": []
@@ -14181,7 +14092,7 @@
       "id": "mix",
       "baseWord": "MIX",
       "phonetic": "/ˈmɪks/",
-      "meaningVi": "pha trộn",
+      "meaningVi": "sự pha trộn; hỗn hợp trộn sẵn",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -14197,7 +14108,7 @@
             "word": "mix",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "pha trộn"
+            "meaningVi": "sự pha trộn; hỗn hợp trộn sẵn"
           }
         ],
         "adjective": [
@@ -14205,7 +14116,7 @@
             "word": "mixed",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "pha trộn, lẫn lộn"
+            "meaningVi": "gồm nhiều loại trộn lẫn; trái chiều"
           }
         ],
         "adverb": []
@@ -14287,7 +14198,7 @@
       "id": "need",
       "baseWord": "NEED",
       "phonetic": "/ˈnid/",
-      "meaningVi": "sự cần",
+      "meaningVi": "nhu cầu, sự cần thiết",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -14297,7 +14208,7 @@
             "word": "need",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "sự cần"
+            "meaningVi": "nhu cầu, sự cần thiết"
           }
         ],
         "adjective": [
@@ -14318,7 +14229,7 @@
       "id": "negative",
       "baseWord": "NEGATIVE",
       "phonetic": "/ˈnɛɡətɪv/",
-      "meaningVi": "điều phủ định",
+      "meaningVi": "câu phủ định",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -14328,7 +14239,7 @@
             "word": "negative",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "điều phủ định"
+            "meaningVi": "câu phủ định"
           }
         ],
         "adjective": [],
@@ -14518,7 +14429,7 @@
             "word": "occasionally",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "thỉnh thoảng"
+            "meaningVi": "thỉnh thoảng, đôi khi"
           }
         ]
       },
@@ -14530,7 +14441,7 @@
       "id": "over",
       "baseWord": "OVER",
       "phonetic": "/ˈoʊvɚ/",
-      "meaningVi": "qua",
+      "meaningVi": "qua; đổ, lật sang; cúi (người) xuống",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -14548,7 +14459,7 @@
             "word": "over",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "qua"
+            "meaningVi": "qua; đổ, lật sang; cúi (người) xuống"
           }
         ]
       },
@@ -14660,7 +14571,7 @@
             "word": "imperfect",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "không hoàn hảo, không hoàn chỉnh, không hoàn toàn"
+            "meaningVi": "không hoàn hảo, không hoàn chỉnh"
           },
           {
             "word": "perfect",
@@ -14764,7 +14675,7 @@
             "word": "poisonous",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "chất độc"
+            "meaningVi": "có độc"
           }
         ],
         "adverb": []
@@ -15065,7 +14976,7 @@
             "word": "presentation",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "trình bày"
+            "meaningVi": "bài thuyết trình, sự trình bày"
           }
         ],
         "adjective": [],
@@ -15079,7 +14990,7 @@
       "id": "principal",
       "baseWord": "PRINCIPAL",
       "phonetic": "/ˈpɹɪnsəpəl/",
-      "meaningVi": "người đứng đầu",
+      "meaningVi": "hiệu trưởng; người đứng đầu",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -15089,7 +15000,7 @@
             "word": "principal",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "người đứng đầu"
+            "meaningVi": "hiệu trưởng; người đứng đầu"
           }
         ],
         "adjective": [],
@@ -15157,7 +15068,7 @@
             "word": "projection",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "phép chiếu"
+            "meaningVi": "sự chiếu, hình chiếu"
           },
           {
             "word": "project",
@@ -15332,7 +15243,7 @@
             "word": "prosperous",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "thịnh vượng, phát đạt"
+            "meaningVi": "thịnh vượng, giàu có"
           }
         ],
         "adverb": []
@@ -15355,7 +15266,7 @@
             "word": "publicity",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "sự quảng bá, tiếng tăm"
+            "meaningVi": "sự quảng bá"
           },
           {
             "word": "public",
@@ -15382,7 +15293,7 @@
       "id": "rate",
       "baseWord": "RATE",
       "phonetic": "/ˈɹeɪt/",
-      "meaningVi": "tỷ lệ",
+      "meaningVi": "tỷ lệ; mức",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -15398,7 +15309,7 @@
             "word": "rate",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "tỷ lệ"
+            "meaningVi": "tỷ lệ; mức"
           }
         ],
         "adjective": [],
@@ -15535,7 +15446,7 @@
             "word": "recording",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "sự ghi"
+            "meaningVi": "bản ghi âm, ghi hình; việc ghi lại"
           },
           {
             "word": "record",
@@ -15647,7 +15558,7 @@
       "id": "relation",
       "baseWord": "RELATION",
       "phonetic": "/ɹiˈleɪʃən/",
-      "meaningVi": "quan hệ",
+      "meaningVi": "mối liên hệ, sự liên quan",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -15663,7 +15574,7 @@
             "word": "relation",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "quan hệ"
+            "meaningVi": "mối liên hệ, sự liên quan"
           }
         ],
         "adjective": [
@@ -15771,7 +15682,7 @@
       "id": "remark",
       "baseWord": "REMARK",
       "phonetic": "/ɹɪˈmɑɹk/",
-      "meaningVi": "sự lưu ý, sự chú ý",
+      "meaningVi": "lời nhận xét",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -15781,7 +15692,7 @@
             "word": "remark",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "sự lưu ý, sự chú ý"
+            "meaningVi": "lời nhận xét"
           }
         ],
         "adjective": [
@@ -15806,36 +15717,6 @@
       "note": null
     },
     {
-      "id": "repute",
-      "baseWord": "REPUTE",
-      "phonetic": "/ɹiˈpjut/",
-      "meaningVi": "tiếng, tiếng tăm, lời đồn",
-      "tier": 4,
-      "examCount": 1,
-      "forms": {
-        "verb": [],
-        "noun": [
-          {
-            "word": "reputation",
-            "tag": "star",
-            "starCount": 1,
-            "meaningVi": "danh tiếng"
-          },
-          {
-            "word": "repute",
-            "tag": "plain",
-            "starCount": null,
-            "meaningVi": "tiếng, tiếng tăm, lời đồn"
-          }
-        ],
-        "adjective": [],
-        "adverb": []
-      },
-      "example": "plastic has a reputation for being cheap",
-      "examAsked": null,
-      "note": "đổi chính tả khi thêm hậu tố"
-    },
-    {
       "id": "restore",
       "baseWord": "RESTORE",
       "phonetic": "/ɹɪˈstɔɹ/",
@@ -15856,7 +15737,7 @@
             "word": "restoration",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "phục hồi"
+            "meaningVi": "sự phục hồi, sự tu sửa"
           }
         ],
         "adjective": [],
@@ -15908,7 +15789,7 @@
       "id": "rigour",
       "baseWord": "RIGOUR",
       "phonetic": "/ˈɹɪɡɚ/",
-      "meaningVi": "sự nghiêm khắc",
+      "meaningVi": "sự chặt chẽ, nghiêm ngặt",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -15918,7 +15799,7 @@
             "word": "rigour",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "sự nghiêm khắc"
+            "meaningVi": "sự chặt chẽ, nghiêm ngặt"
           }
         ],
         "adjective": [
@@ -15939,7 +15820,7 @@
       "id": "risk",
       "baseWord": "RISK",
       "phonetic": "/ˈɹɪsk/",
-      "meaningVi": "sự liều, sự mạo hiểm",
+      "meaningVi": "nguy cơ, rủi ro",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -15949,7 +15830,7 @@
             "word": "risk",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "sự liều, sự mạo hiểm"
+            "meaningVi": "nguy cơ, rủi ro"
           }
         ],
         "adjective": [
@@ -15957,7 +15838,7 @@
             "word": "risky",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "nguy hiểm"
+            "meaningVi": "mạo hiểm, nhiều rủi ro"
           }
         ],
         "adverb": []
@@ -16031,7 +15912,7 @@
             "word": "savings",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "tiết kiệm"
+            "meaningVi": "tiền tiết kiệm"
           }
         ],
         "adjective": [],
@@ -16062,7 +15943,7 @@
             "word": "saying",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "câu ngạn ngữ, câu nói cửa miệng"
+            "meaningVi": "câu tục ngữ, câu nói quen thuộc"
           }
         ],
         "adjective": [],
@@ -16151,7 +16032,7 @@
       "id": "self",
       "baseWord": "SELF",
       "phonetic": "/ˈsɛlf/",
-      "meaningVi": "tự",
+      "meaningVi": "bản thân",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -16161,7 +16042,7 @@
             "word": "self",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "tự"
+            "meaningVi": "bản thân"
           }
         ],
         "adjective": [
@@ -16172,14 +16053,7 @@
             "meaningVi": "ích kỷ"
           }
         ],
-        "adverb": [
-          {
-            "word": "themselves",
-            "tag": "star",
-            "starCount": 1,
-            "meaningVi": "chính họ"
-          }
-        ]
+        "adverb": []
       },
       "example": "in the same way as they themselves do",
       "examAsked": null,
@@ -16200,17 +16074,16 @@
             "tag": "star",
             "starCount": 1,
             "meaningVi": "tuổi bảy mươi; thập niên 70"
-          }
-        ],
-        "adjective": [],
-        "adverb": [
+          },
           {
             "word": "seventy",
             "tag": "plain",
             "starCount": null,
             "meaningVi": "bảy mươi"
           }
-        ]
+        ],
+        "adjective": [],
+        "adverb": []
       },
       "example": "both in their seventies and from the UK",
       "examAsked": null,
@@ -16220,7 +16093,7 @@
       "id": "sharp",
       "baseWord": "SHARP",
       "phonetic": "/ˈʃɑɹp/",
-      "meaningVi": "sắt, nhọn, bén",
+      "meaningVi": "sắc, nhọn, bén",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -16229,7 +16102,7 @@
             "word": "sharpen",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "làm sắc nét"
+            "meaningVi": "gọt, mài cho sắc; làm sắc nét"
           }
         ],
         "noun": [],
@@ -16238,7 +16111,7 @@
             "word": "sharp",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "sắt, nhọn, bén"
+            "meaningVi": "sắc, nhọn, bén"
           }
         ],
         "adverb": [
@@ -16246,7 +16119,7 @@
             "word": "sharply",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "sắc nét"
+            "meaningVi": "một cách sắc nét; (tăng, giảm) mạnh, đột ngột"
           }
         ]
       },
@@ -16291,7 +16164,7 @@
             "word": "simply",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "đơn giản"
+            "meaningVi": "một cách đơn giản"
           }
         ]
       },
@@ -16338,41 +16211,10 @@
       "note": null
     },
     {
-      "id": "spend",
-      "baseWord": "SPEND",
-      "phonetic": "/ˈspɛnd/",
-      "meaningVi": "tiêu, tiêu pha",
-      "tier": 4,
-      "examCount": 1,
-      "forms": {
-        "verb": [
-          {
-            "word": "spend",
-            "tag": "plain",
-            "starCount": null,
-            "meaningVi": "tiêu, tiêu pha"
-          }
-        ],
-        "noun": [],
-        "adjective": [
-          {
-            "word": "expensive",
-            "tag": "star",
-            "starCount": 1,
-            "meaningVi": "đắt tiền"
-          }
-        ],
-        "adverb": []
-      },
-      "example": "as travel became less expensive",
-      "examAsked": null,
-      "note": "biến đổi bất quy tắc"
-    },
-    {
       "id": "stable",
       "baseWord": "STABLE",
       "phonetic": "/ˈsteɪbəl/",
-      "meaningVi": "vững vàng",
+      "meaningVi": "vững chắc, ổn định",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -16390,7 +16232,7 @@
             "word": "stable",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "vững vàng"
+            "meaningVi": "vững chắc, ổn định"
           },
           {
             "word": "unstable",
@@ -16537,13 +16379,13 @@
             "word": "swim",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "sự bơi lội"
+            "meaningVi": "một lần bơi, buổi bơi"
           },
           {
             "word": "swimming",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "sự bơi"
+            "meaningVi": "môn bơi, việc bơi lội"
           }
         ],
         "adjective": [],
@@ -16557,7 +16399,7 @@
       "id": "technical",
       "baseWord": "TECHNICAL",
       "phonetic": "/ˈtɛknɪkəl/",
-      "meaningVi": "kỹ thuật",
+      "meaningVi": "thuộc về kỹ thuật",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -16581,7 +16423,7 @@
             "word": "technical",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "kỹ thuật"
+            "meaningVi": "thuộc về kỹ thuật"
           }
         ],
         "adverb": [
@@ -16639,7 +16481,7 @@
       "id": "tense",
       "baseWord": "TENSE",
       "phonetic": "/ˈtɛns/",
-      "meaningVi": "thời",
+      "meaningVi": "thì (ngữ pháp)",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -16655,7 +16497,7 @@
             "word": "tense",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "thời"
+            "meaningVi": "thì (ngữ pháp)"
           }
         ],
         "adjective": [],
@@ -16738,7 +16580,7 @@
       "id": "treat",
       "baseWord": "TREAT",
       "phonetic": "/ˈtɹit/",
-      "meaningVi": "sự đãi, sự thết đãi",
+      "meaningVi": "món ngon hoặc niềm vui đặc biệt (để đãi, thưởng)",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -16754,7 +16596,7 @@
             "word": "treat",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "sự đãi, sự thết đãi"
+            "meaningVi": "món ngon hoặc niềm vui đặc biệt (để đãi, thưởng)"
           }
         ],
         "adjective": [],
@@ -16773,7 +16615,14 @@
       "examCount": 1,
       "forms": {
         "verb": [],
-        "noun": [],
+        "noun": [
+          {
+            "word": "twenty",
+            "tag": "plain",
+            "starCount": null,
+            "meaningVi": "hai mươi"
+          }
+        ],
         "adjective": [
           {
             "word": "twentieth",
@@ -16782,14 +16631,7 @@
             "meaningVi": "thứ hai mươi"
           }
         ],
-        "adverb": [
-          {
-            "word": "twenty",
-            "tag": "plain",
-            "starCount": null,
-            "meaningVi": "hai mươi"
-          }
-        ]
+        "adverb": []
       },
       "example": "the first part of the twentieth century",
       "examAsked": null,
@@ -16804,7 +16646,14 @@
       "examCount": 1,
       "forms": {
         "verb": [],
-        "noun": [],
+        "noun": [
+          {
+            "word": "two",
+            "tag": "plain",
+            "starCount": null,
+            "meaningVi": "hai"
+          }
+        ],
         "adjective": [],
         "adverb": [
           {
@@ -16812,12 +16661,6 @@
             "tag": "star",
             "starCount": 1,
             "meaningVi": "hai lần"
-          },
-          {
-            "word": "two",
-            "tag": "plain",
-            "starCount": null,
-            "meaningVi": "hai"
           }
         ]
       },
@@ -16984,7 +16827,7 @@
       "id": "view",
       "baseWord": "VIEW",
       "phonetic": "/ˈvju/",
-      "meaningVi": "sự nhìn, sự thấy, tầm nhìn, tầm mắt",
+      "meaningVi": "quang cảnh, cảnh nhìn thấy; tầm nhìn",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -17000,7 +16843,7 @@
             "word": "view",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "sự nhìn, sự thấy, tầm nhìn, tầm mắt"
+            "meaningVi": "quang cảnh, cảnh nhìn thấy; tầm nhìn"
           }
         ],
         "adjective": [],
@@ -17024,7 +16867,7 @@
             "word": "visibility",
             "tag": "diamond",
             "starCount": null,
-            "meaningVi": "tầm nhìn"
+            "meaningVi": "tầm nhìn xa (do thời tiết)"
           }
         ],
         "adjective": [
@@ -17099,7 +16942,7 @@
             "word": "visitor",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "du khách"
+            "meaningVi": "khách đến thăm, du khách"
           },
           {
             "word": "visit",
@@ -17167,7 +17010,7 @@
             "word": "warning",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "sự báo trước"
+            "meaningVi": "lời cảnh báo, dấu hiệu cảnh báo"
           }
         ],
         "adjective": [],
@@ -17212,7 +17055,7 @@
       "id": "wed",
       "baseWord": "WED",
       "phonetic": "/ˈwɛd/",
-      "meaningVi": "đám cưới",
+      "meaningVi": "cưới, kết hôn",
       "tier": 4,
       "examCount": 1,
       "forms": {
@@ -17221,7 +17064,7 @@
             "word": "wed",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "đám cưới"
+            "meaningVi": "cưới, kết hôn"
           }
         ],
         "noun": [
