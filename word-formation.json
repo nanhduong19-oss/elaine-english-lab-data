@@ -15598,41 +15598,42 @@
       "note": null
     },
     {
-      "id": "relevant",
-      "baseWord": "RELEVANT",
-      "phonetic": "/ˈɹɛləvənt/",
-      "meaningVi": "có liên quan",
+      "id": "restrict",
+      "baseWord": "RESTRICT",
+      "phonetic": "/ɹiˈstɹɪkt/",
+      "meaningVi": "hạn chế",
       "tier": 4,
       "examCount": 1,
       "forms": {
-        "verb": [],
+        "verb": [
+          {
+            "word": "restrict",
+            "tag": "plain",
+            "starCount": null,
+            "meaningVi": "hạn chế"
+          }
+        ],
         "noun": [
           {
-            "word": "relevance",
-            "tag": "diamond",
-            "starCount": null,
-            "meaningVi": "sự liên quan"
+            "word": "restriction",
+            "tag": "star",
+            "starCount": 1,
+            "meaningVi": "quy định hạn chế"
           }
         ],
         "adjective": [
           {
-            "word": "irrelevant",
-            "tag": "star",
-            "starCount": 1,
-            "meaningVi": "không liên quan"
-          },
-          {
-            "word": "relevant",
-            "tag": "plain",
+            "word": "restricted",
+            "tag": "diamond",
             "starCount": null,
-            "meaningVi": "có liên quan"
+            "meaningVi": "bị hạn chế"
           }
         ],
         "adverb": []
       },
-      "example": "getting rid of this irrelevant information",
-      "examAsked": null,
-      "note": "tiền tố phủ định ir-"
+      "example": "a large number of restrictions on hunting",
+      "examAsked": "dạng số nhiều restrictions",
+      "note": null
     },
     {
       "id": "rely",
@@ -15748,42 +15749,41 @@
       "note": "đổi chính tả khi thêm hậu tố"
     },
     {
-      "id": "restrict",
-      "baseWord": "RESTRICT",
-      "phonetic": "/ɹiˈstɹɪkt/",
-      "meaningVi": "hạn chế",
+      "id": "relevant",
+      "baseWord": "RELEVANT",
+      "phonetic": "/ˈɹɛləvənt/",
+      "meaningVi": "có liên quan",
       "tier": 4,
       "examCount": 1,
       "forms": {
-        "verb": [
-          {
-            "word": "restrict",
-            "tag": "plain",
-            "starCount": null,
-            "meaningVi": "hạn chế"
-          }
-        ],
+        "verb": [],
         "noun": [
           {
-            "word": "restriction",
-            "tag": "star",
-            "starCount": 1,
-            "meaningVi": "quy định hạn chế"
+            "word": "relevance",
+            "tag": "diamond",
+            "starCount": null,
+            "meaningVi": "sự liên quan"
           }
         ],
         "adjective": [
           {
-            "word": "restricted",
-            "tag": "diamond",
+            "word": "irrelevant",
+            "tag": "star",
+            "starCount": 1,
+            "meaningVi": "không liên quan"
+          },
+          {
+            "word": "relevant",
+            "tag": "plain",
             "starCount": null,
-            "meaningVi": "bị hạn chế"
+            "meaningVi": "có liên quan"
           }
         ],
         "adverb": []
       },
-      "example": "a large number of restrictions on hunting",
-      "examAsked": "dạng số nhiều restrictions",
-      "note": null
+      "example": "getting rid of this irrelevant information",
+      "examAsked": null,
+      "note": "tiền tố phủ định ir-"
     },
     {
       "id": "rigour",
@@ -16248,43 +16248,6 @@
       "note": "đổi chính tả khi thêm hậu tố"
     },
     {
-      "id": "straight",
-      "baseWord": "STRAIGHT",
-      "phonetic": "/ˈstɹeɪt/",
-      "meaningVi": "thẳng",
-      "tier": 4,
-      "examCount": 1,
-      "forms": {
-        "verb": [
-          {
-            "word": "straighten",
-            "tag": "star",
-            "starCount": 1,
-            "meaningVi": "làm thẳng"
-          }
-        ],
-        "noun": [],
-        "adjective": [
-          {
-            "word": "straight",
-            "tag": "plain",
-            "starCount": null,
-            "meaningVi": "thẳng"
-          },
-          {
-            "word": "straightforward",
-            "tag": "diamond",
-            "starCount": null,
-            "meaningVi": "đơn giản, dễ hiểu, thẳng thắn"
-          }
-        ],
-        "adverb": []
-      },
-      "example": "later attempts to straighten the tower",
-      "examAsked": null,
-      "note": null
-    },
-    {
       "id": "strategy",
       "baseWord": "STRATEGY",
       "phonetic": "/ˈstɹætədʒi/",
@@ -16321,6 +16284,43 @@
       "example": "the artworks are placed strategically around the city",
       "examAsked": null,
       "note": "đổi chính tả khi thêm hậu tố"
+    },
+    {
+      "id": "straight",
+      "baseWord": "STRAIGHT",
+      "phonetic": "/ˈstɹeɪt/",
+      "meaningVi": "thẳng",
+      "tier": 4,
+      "examCount": 1,
+      "forms": {
+        "verb": [
+          {
+            "word": "straighten",
+            "tag": "star",
+            "starCount": 1,
+            "meaningVi": "làm thẳng"
+          }
+        ],
+        "noun": [],
+        "adjective": [
+          {
+            "word": "straight",
+            "tag": "plain",
+            "starCount": null,
+            "meaningVi": "thẳng"
+          },
+          {
+            "word": "straightforward",
+            "tag": "diamond",
+            "starCount": null,
+            "meaningVi": "đơn giản, dễ hiểu, thẳng thắn"
+          }
+        ],
+        "adverb": []
+      },
+      "example": "later attempts to straighten the tower",
+      "examAsked": null,
+      "note": null
     },
     {
       "id": "sustain",
@@ -16750,6 +16750,67 @@
       "note": null
     },
     {
+      "id": "view",
+      "baseWord": "VIEW",
+      "phonetic": "/ˈvju/",
+      "meaningVi": "quang cảnh, cảnh nhìn thấy; tầm nhìn",
+      "tier": 4,
+      "examCount": 1,
+      "forms": {
+        "verb": [],
+        "noun": [
+          {
+            "word": "viewer",
+            "tag": "star",
+            "starCount": 1,
+            "meaningVi": "người xem"
+          },
+          {
+            "word": "view",
+            "tag": "plain",
+            "starCount": null,
+            "meaningVi": "quang cảnh, cảnh nhìn thấy; tầm nhìn"
+          }
+        ],
+        "adjective": [],
+        "adverb": []
+      },
+      "example": "will give viewers a better idea of the actual size",
+      "examAsked": "dạng số nhiều viewers",
+      "note": null
+    },
+    {
+      "id": "vacant",
+      "baseWord": "VACANT",
+      "phonetic": "/ˈveɪkənt/",
+      "meaningVi": "bỏ trống",
+      "tier": 4,
+      "examCount": 1,
+      "forms": {
+        "verb": [],
+        "noun": [
+          {
+            "word": "vacancy",
+            "tag": "star",
+            "starCount": 1,
+            "meaningVi": "chỗ trống"
+          }
+        ],
+        "adjective": [
+          {
+            "word": "vacant",
+            "tag": "plain",
+            "starCount": null,
+            "meaningVi": "bỏ trống"
+          }
+        ],
+        "adverb": []
+      },
+      "example": "wait six months for a suitable job vacancy",
+      "examAsked": null,
+      "note": "đổi chính tả khi thêm hậu tố"
+    },
+    {
       "id": "usual",
       "baseWord": "USUAL",
       "phonetic": "/ˈjuʒəwəl/",
@@ -16793,67 +16854,6 @@
       "note": "tiền tố phủ định un-"
     },
     {
-      "id": "vacant",
-      "baseWord": "VACANT",
-      "phonetic": "/ˈveɪkənt/",
-      "meaningVi": "bỏ trống",
-      "tier": 4,
-      "examCount": 1,
-      "forms": {
-        "verb": [],
-        "noun": [
-          {
-            "word": "vacancy",
-            "tag": "star",
-            "starCount": 1,
-            "meaningVi": "chỗ trống"
-          }
-        ],
-        "adjective": [
-          {
-            "word": "vacant",
-            "tag": "plain",
-            "starCount": null,
-            "meaningVi": "bỏ trống"
-          }
-        ],
-        "adverb": []
-      },
-      "example": "wait six months for a suitable job vacancy",
-      "examAsked": null,
-      "note": "đổi chính tả khi thêm hậu tố"
-    },
-    {
-      "id": "view",
-      "baseWord": "VIEW",
-      "phonetic": "/ˈvju/",
-      "meaningVi": "quang cảnh, cảnh nhìn thấy; tầm nhìn",
-      "tier": 4,
-      "examCount": 1,
-      "forms": {
-        "verb": [],
-        "noun": [
-          {
-            "word": "viewer",
-            "tag": "star",
-            "starCount": 1,
-            "meaningVi": "người xem"
-          },
-          {
-            "word": "view",
-            "tag": "plain",
-            "starCount": null,
-            "meaningVi": "quang cảnh, cảnh nhìn thấy; tầm nhìn"
-          }
-        ],
-        "adjective": [],
-        "adverb": []
-      },
-      "example": "will give viewers a better idea of the actual size",
-      "examAsked": "dạng số nhiều viewers",
-      "note": null
-    },
-    {
       "id": "visible",
       "baseWord": "VISIBLE",
       "phonetic": "/ˈvɪzəbəl/",
@@ -16891,42 +16891,35 @@
       "note": "tiền tố phủ định in-"
     },
     {
-      "id": "vision",
-      "baseWord": "VISION",
-      "phonetic": "/ˈvɪʒən/",
-      "meaningVi": "tầm nhìn",
+      "id": "warn",
+      "baseWord": "WARN",
+      "phonetic": "/ˈwɔɹn/",
+      "meaningVi": "cảnh báo",
       "tier": 4,
       "examCount": 1,
       "forms": {
-        "verb": [],
-        "noun": [
+        "verb": [
           {
-            "word": "vision",
+            "word": "warn",
             "tag": "plain",
             "starCount": null,
-            "meaningVi": "tầm nhìn"
+            "meaningVi": "cảnh báo"
           }
         ],
-        "adjective": [
+        "noun": [
           {
-            "word": "visual",
+            "word": "warning",
             "tag": "star",
             "starCount": 1,
-            "meaningVi": "trực quan"
+            "meaningVi": "lời cảnh báo, dấu hiệu cảnh báo"
           }
         ],
-        "adverb": [
-          {
-            "word": "visually",
-            "tag": "diamond",
-            "starCount": null,
-            "meaningVi": "về mặt thị giác"
-          }
-        ]
+        "adjective": [],
+        "adverb": []
       },
-      "example": "make visual associations",
+      "example": "the matriarch's warning is vital",
       "examAsked": null,
-      "note": "biến đổi bất quy tắc"
+      "note": null
     },
     {
       "id": "visit",
@@ -16990,35 +16983,42 @@
       "note": "đổi chính tả khi thêm hậu tố"
     },
     {
-      "id": "warn",
-      "baseWord": "WARN",
-      "phonetic": "/ˈwɔɹn/",
-      "meaningVi": "cảnh báo",
+      "id": "vision",
+      "baseWord": "VISION",
+      "phonetic": "/ˈvɪʒən/",
+      "meaningVi": "tầm nhìn",
       "tier": 4,
       "examCount": 1,
       "forms": {
-        "verb": [
-          {
-            "word": "warn",
-            "tag": "plain",
-            "starCount": null,
-            "meaningVi": "cảnh báo"
-          }
-        ],
+        "verb": [],
         "noun": [
           {
-            "word": "warning",
-            "tag": "star",
-            "starCount": 1,
-            "meaningVi": "lời cảnh báo, dấu hiệu cảnh báo"
+            "word": "vision",
+            "tag": "plain",
+            "starCount": null,
+            "meaningVi": "tầm nhìn"
           }
         ],
-        "adjective": [],
-        "adverb": []
+        "adjective": [
+          {
+            "word": "visual",
+            "tag": "star",
+            "starCount": 1,
+            "meaningVi": "trực quan"
+          }
+        ],
+        "adverb": [
+          {
+            "word": "visually",
+            "tag": "diamond",
+            "starCount": null,
+            "meaningVi": "về mặt thị giác"
+          }
+        ]
       },
-      "example": "the matriarch's warning is vital",
+      "example": "make visual associations",
       "examAsked": null,
-      "note": null
+      "note": "biến đổi bất quy tắc"
     },
     {
       "id": "wealth",
